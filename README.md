@@ -219,16 +219,6 @@ The two experiments represent different prediction scenarios.
 - Classification thresholds may need to reflect business costs and campaign capacity.
 - Customer targeting should consider fairness, privacy and regulatory compliance.
 
-## Project Files
-
-```text
-Bank-Marketing-Campaign-Prediction/
-│
-├── BankMarketing.ipynb
-├── README.md
-└── dataset/
-    └── bank-full.csv
-```
 
 ## How to Run the Project
 
