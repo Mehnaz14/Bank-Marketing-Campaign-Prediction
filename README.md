@@ -220,20 +220,6 @@ The two experiments represent different prediction scenarios.
 - Customer targeting should consider fairness, privacy and regulatory compliance.
 
 
-## How to Run the Project
-
-1. Clone or download this repository.
-2. Install Python and Jupyter Notebook.
-3. Install the required libraries:
-
-```bash
-pip install numpy pandas matplotlib seaborn scipy scikit-learn jupyter
-```
-
-4. Download the Bank Marketing dataset from the UCI Machine Learning Repository.
-5. Update the dataset path in the notebook to match your local file location.
-6. Open `BankMarketing.ipynb` in Jupyter Notebook.
-7. Run the notebook cells sequentially.
 
 ## Author
 
@@ -248,5 +234,3 @@ Moro, S., Rita, P., & Cortez, P. (2014). Bank Marketing. UCI Machine Learning Re
 https://doi.org/10.24432/C5K306
 
 ---
-
-*This project was developed for educational purposes to explore data analytics, statistical analysis, customer segmentation and machine learning applications in banking marketing campaigns.*
